@@ -1,0 +1,6 @@
+{
+  "name": "CAHAYA MEDIA – POS & Printing Management System",
+  "description": "Aplikasi kasir ATK terpisah dan manajemen pesanan percetakan terintegrasi dengan satu sistem pembayaran dan laporan keuangan untuk Toko Cahaya Media, Krajan – Kepanjen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
